@@ -1,0 +1,17 @@
+{
+  "shodan_api_key": "YOUR_SHODAN_API_KEY",
+  "virustotal_api_key": "YOUR_VIRUSTOTAL_API_KEY",
+  "hunter_api_key": "YOUR_HUNTER_API_KEY",
+  "ipinfo_token": "YOUR_IPINFO_TOKEN",
+  "abuseipdb_api_key": "YOUR_ABUSEIPDB_API_KEY",
+  "whoisxml_api_key": "YOUR_WHOISXML_API_KEY",
+  "numverify_api_key": "YOUR_NUMVERIFY_API_KEY",
+  "haveibeenpwned_key": "YOUR_HIBP_API_KEY",
+  "censys_api_id": "YOUR_CENSYS_API_ID",
+  "censys_api_secret": "YOUR_CENSYS_API_SECRET",
+  "securitytrails_key": "YOUR_SECURITYTRAILS_KEY",
+  "fullcontact_key": "YOUR_FULLCONTACT_KEY",
+  "emailrep_key": "YOUR_EMAILREP_KEY",
+  "greynoise_key": "YOUR_GREYNOISE_KEY",
+  "urlscan_key": "YOUR_URLSCAN_KEY"
+}
